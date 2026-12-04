@@ -2,7 +2,7 @@
   "dependencies": {
     "compromise": "^14.9.0",
     "gpt-3-encoder": "^1.1.4",
-    "terser": "^5.19.0"
+    "terser": "^5.51.3"
   },
   "name": "chainstack-dlp",
   "description": "Chrome extention that redacts potentially sensitive information before quering ChatGPT",
